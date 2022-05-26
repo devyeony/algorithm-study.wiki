@@ -1,9 +1,9 @@
 ## ✨ Issue Management
 - 이슈 생성시 미리 작성해둔 Issue Template을 바탕으로 이슈를 작성한다.
-  - Algorithm Theme Issue Template
+  - [Algorithm Theme Issue Template](https://github.com/devyeony/algorithm-study/blob/main/.github/ISSUE_TEMPLATE/algorithm-theme-issue-template.md)
     - 알고리즘 주제에 맞춘 Issue Template
     - 알고리즘 주제에 맞춰 이슈를 생성한다
-  - General Issue Template
+  - [General Issue Template](https://github.com/devyeony/algorithm-study/blob/main/.github/ISSUE_TEMPLATE/general-issue-template.md)
     - 알고리즘 주제 외 일반적인 이슈 생성시 사용하는 Issue Template
 - 이슈번호는 커밋 메세지에서 활용된다.
 
