@@ -5,9 +5,9 @@
     - 알고리즘 주제에 맞춰 이슈를 생성한다
   - [General Issue Template](https://github.com/devyeony/algorithm-study/blob/main/.github/ISSUE_TEMPLATE/general-issue-template.md)
     - 알고리즘 주제 외 일반적인 이슈 생성시 사용하는 Issue Template
-- 이슈번호는 커밋 메세지에서 활용된다.
-
+- Issues 탭에서 New Issue 버튼 클릭시 아래와 같이 템플릿을 선택할 수 있다.
 ![image](https://user-images.githubusercontent.com/54801793/170509028-52a34a4f-7d43-4b39-a4eb-63cf6105b7e1.png)
+- 이슈번호는 커밋 메세지에서 활용된다.
 
 ## ✨ Branch Strategy
 - 브랜치는 크게 공유 브랜치와 개인 브랜치로 나뉜다 (총 5개)
