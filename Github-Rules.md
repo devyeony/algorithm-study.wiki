@@ -10,20 +10,21 @@
 - 이슈번호는 커밋 메세지에서 활용된다.
 
 ## ✨ Branch Strategy
-- 브랜치는 크게 공유 브랜치와 개인 브랜치로 나뉜다 (총 5개)
-  - 공유 브랜치 : main 브랜치
-  - 개인 브랜치 : aiden, hayden, leonard, sawyer 브랜치
 - **Conflict를 최소화하기 위한 Git 작업 순서**
-  1) main 브랜치 Pull
-  2) 내 브랜치로 checkout
-  3) 내 브랜치에 main 브랜치의 변경사항 merge해서 반영 후 push
-  4) 내 브랜치에 checkout 된 상태로 코드 작성 후 commit, push
-  5) main 브랜치로 checkout 후 Pull
-  6) 내 브랜치로 checkout
-  7) 내 브랜치에 그 사이에 생긴 main 브랜치의 변경사항 merge해서 반영 후 push
-  8) main 브랜치로 checkout
-  9) main 브랜치에 내 브랜치를 merge해서 반영 후 push 
-
+  - <u>내 레퍼지토리에서의 작업</u>
+    - 우선 원본 레퍼지토리(devyeony/algorithm-study)를 Fork 해온 상태라고 가정한다.
+      - 원본 레퍼지토리가 아닌 Fork하여 생성된 내 레퍼지토리(내 깃허브 아이디/algorithm-study)를 Clone 해야 한다.
+      - 원본 레퍼지토리를 리모트 레퍼지토리로 추가해야 한다.
+        - 아래 포스팅을 참고한다.
+          - [Fork 한 repository 최신으로 동기화하기(Git Command 사용)](https://wiznxt.tistory.com/636)
+          - [Fork 한 repository 최신으로 동기화하기(Sourcetree 사용)](https://json.postype.com/post/210431)
+    - 원본 레퍼지토리(devyeony/algorithm-study)를 Fetch 하여 변경사항을 가져온다.
+    - 내 레퍼지토리 main 브랜치에 원본 레퍼지토리 main 브랜치의 변경사항을 Merge해서 반영 후 Push
+    - 내 레퍼지토리 main 브랜치에 Checkout 된 상태로 코드 작성 후 Commit, Push
+    - 원본 레퍼지토리를 Fetch 하여 그 사이에 생긴 변경사항을 가져온다.
+    - 내 레퍼지토리 main 브랜치에 그 사이에 생긴 원본 레퍼지토리 main 브랜치의 변경사항을 Merge해서 반영 후 Push
+  - <u>원본 레퍼지토리에 내 레퍼지토리의 변경사항 반영</u>
+    - 우선 내 레퍼지토리 main 브랜치에 원본 레퍼지토리의 변경사항이 잘 반영되어 있는지 확인하고 싱크를 맞춘다.
 ## ✨ Commit Message Style Guide
 - 커밋 메세지 작성시 제일 앞에 **알고리즘 주제와 관련된 이슈번호**를 붙이며 알고리즘 문제 사이트명, 문제번호, 문제명을 함께 기입한다.
 - (선택사항) 필요시 본문을 작성할 수 있다.
