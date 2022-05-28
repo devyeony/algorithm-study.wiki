@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/54801793/170509028-52a34a4f-7d43-4b39-a4eb-63cf6105b7e1.png)
 - 이슈번호는 커밋 메세지에서 활용된다.
 
-## ✨ Branch Strategy
+## ✨ Git Workflow
 - **Conflict를 최소화하기 위한 Git 작업 순서**
   - <u>내 레퍼지토리에서의 작업</u>
     - 우선 원본 레퍼지토리(devyeony/algorithm-study)를 Fork 해온 상태라고 가정한다.
