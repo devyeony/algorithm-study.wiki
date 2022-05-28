@@ -25,6 +25,26 @@
     - 내 레퍼지토리 main 브랜치에 그 사이에 생긴 원본 레퍼지토리 main 브랜치의 변경사항을 Merge해서 반영 후 Push
   - <u>원본 레퍼지토리에 내 레퍼지토리의 변경사항 반영</u>
     - 우선 내 레퍼지토리 main 브랜치에 원본 레퍼지토리의 변경사항이 잘 반영되어 있는지 확인하고 싱크를 맞춘다.
+      - 변경사항이 잘 반영되어 있는 경우
+![image](https://user-images.githubusercontent.com/54801793/170827017-fe2b449a-93c4-4501-bff4-3331d91001e4.png)
+      - 변경사항이 반영되어 있지 않은 경우(이 때 Fetch upstream 클릭 - Fetch and merge 클릭으로 원본 레퍼지트로 main 브랜치의 내용을 반영할 수 있음)
+![image](https://user-images.githubusercontent.com/54801793/170827022-4412f147-e7b7-465a-bc91-61d167aa2446.png)
+    - Pull Request를 작성한다.
+      - 나의 깃허브 레퍼지토리에서 Pull Requests 탭을 클릭 - New pull request 클릭
+![image](https://user-images.githubusercontent.com/54801793/170826069-2339f374-22a2-4eb7-9b67-423cd0bcf26f.png)
+      - Create pull request 클릭
+![image](https://user-images.githubusercontent.com/54801793/170826139-38827963-2232-4e5a-9d33-a4b553c851f0.png)
+      - PR 템플릿에 맞춰 다음의 내용을 작성한 후 Create pull request 를 클릭
+        - **제목 -** 알고리즘 주제 : ##
+        - **❓ Description -** ##과 관련된 알고리즘 문제풀이 PR
+        - **🖍️ Changes details -** (선택) 변경사항을 상세하게 기술하고자 할 때 추가적으로 쓴다.
+        - **📷 Screenshot -** (선택) 필요시 스크린샷을 첨부한다.
+        - **Reviews -** 자기 자신을 제외한 팀원들
+        - **Assignees -** 자기 자신
+        - **Labels -** problem solving
+![image](https://user-images.githubusercontent.com/54801793/170826646-f4b91498-90ce-4001-89b7-7d4a50ed9b1f.png)
+
+
 ## ✨ Commit Message Style Guide
 - 커밋 메세지 작성시 제일 앞에 **알고리즘 주제와 관련된 이슈번호**를 붙이며 알고리즘 문제 사이트명, 문제번호, 문제명을 함께 기입한다.
 - (선택사항) 필요시 본문을 작성할 수 있다.
