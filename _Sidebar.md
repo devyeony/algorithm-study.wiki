@@ -13,3 +13,7 @@
 - [Directory Structure](https://github.com/devyeony/algorithm-study/wiki/Directory-Structure)
 
 ---
+
+### 💡 Tip
+
+---
