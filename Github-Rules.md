@@ -16,8 +16,8 @@
       - 원본 레퍼지토리가 아닌 Fork하여 생성된 내 레퍼지토리(내 깃허브 아이디/algorithm-study)를 Clone 해야 한다.
       - 원본 레퍼지토리를 리모트 레퍼지토리로 추가해야 한다.
         - 아래 포스팅을 참고한다.
-          - [Fork 한 repository 최신으로 동기화하기(Git Command 사용)](https://wiznxt.tistory.com/636)
-          - [Fork 한 repository 최신으로 동기화하기(Sourcetree 사용)](https://json.postype.com/post/210431)
+          - [Fork 한 repository 최신으로 동기화하기(Git Command 사용)](https://json.postype.com/post/210431)
+          - [Fork 한 repository 최신으로 동기화하기(Sourcetree 사용)](https://wiznxt.tistory.com/636)
     - 원본 레퍼지토리(devyeony/algorithm-study)를 Fetch 하여 변경사항을 가져온다.
     - 내 레퍼지토리 main 브랜치에 원본 레퍼지토리 main 브랜치의 변경사항을 Merge해서 반영 후 Push
     - 내 레퍼지토리 main 브랜치에 Checkout 된 상태로 코드 작성 후 Commit, Push
