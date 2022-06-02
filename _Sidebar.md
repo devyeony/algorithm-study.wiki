@@ -15,7 +15,7 @@
 ---
 
 ### 🧑‍🏫 Presentation
-- [2022-06]()
+- [2022-06](https://github.com/devyeony/algorithm-study/wiki/2022-06)
 
 ---
 
