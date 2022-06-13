@@ -1,6 +1,4 @@
-<img src="https://user-images.githubusercontent.com/54801793/173392774-d0dc9b71-0585-4920-b871-3d1d34a7d85f.png" width="600" height="400"/>
-
-### 📚 알고리즘 문제풀이 스터디 Wiki
+# 📚 알고리즘 문제풀이 스터디 Wiki
 
 ## 🗓️ Schedule
 - 기한 : 2022-05-26 ~ (미정)
